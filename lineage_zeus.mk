@@ -7,6 +7,13 @@
 # Inherit from zeus device
 $(call inherit-product, device/xiaomi/zeus/device.mk)
 
+# AxionOS
+TARGET_DISABLE_EPPE := true
+AXION_MAINTAINER := Ahmet
+AXION_PROCESSOR := Snapdragon_8_Gen_1
+AXION_CAMERA_REAR_INFO := 50,50,50
+AXION_CAMERA_FRONT_INFO := 32
+
 # Inherit from common lineage configuration
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
 
