@@ -10,6 +10,12 @@ $(call inherit-product, device/xiaomi/sm8450-common/common.mk)
 
 # Inherit from the proprietary version
 $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
+# MIUI Camera
+$(call inherit-product, device/xiaomi/miuicamera-zeus/device.mk)
+
+# Dolby Atmos
+$(call inherit-product, hardware/dolby/dolby.mk)
+
 
 # Audio
 PRODUCT_COPY_FILES += \
