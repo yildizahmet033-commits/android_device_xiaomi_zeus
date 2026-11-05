@@ -28,3 +28,9 @@ TARGET_SCREEN_DENSITY := 560
 
 # MIUI Camera
 include device/xiaomi/miuicamera-zeus/BoardConfig.mk
+
+# Dolby: bu ağaçta vendor manifest SKU başına üretiliyor; Dolby HAL kayıtlarını taro manifest dosyasına taşı
+DEVICE_MANIFEST_TARO_FILES += \
+    hardware/dolby/configs/vintf/vendor.dolby.hardware.dms@2.0-service.xml \
+    hardware/dolby/configs/vintf/vendor.dolby.media.c2@1.0-service.xml
+DEVICE_MANIFEST_FILE := $(filter-out hardware/dolby/%,$(DEVICE_MANIFEST_FILE))
