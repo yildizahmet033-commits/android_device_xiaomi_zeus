@@ -26,8 +26,8 @@ TARGET_VENDOR_PROP += $(DEVICE_PATH)/properties/vendor.prop
 # Screen density
 TARGET_SCREEN_DENSITY := 560
 
-# MIUI Camera
-include device/xiaomi/miuicamera-zeus/BoardConfig.mk
+# HyperOS Leica Camera
+include vendor/xiaomi/leicacamera-zeus/BoardConfig.mk
 
 # Dolby: bu ağaçta vendor manifest SKU başına üretiliyor; Dolby HAL kayıtlarını taro manifest dosyasına taşı
 DEVICE_MANIFEST_TARO_FILES += \
