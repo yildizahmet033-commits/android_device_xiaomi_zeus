@@ -28,13 +28,13 @@ PRODUCT_PACKAGES += \
     AxionDialer \
     AxionContacts
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/prebuilt/axion/configs/com.android.dialer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.dialer.xml \
-    $(LOCAL_PATH)/prebuilt/axion/configs/com.android.contacts.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.contacts.xml \
-    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.dialer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.dialer.xml \
-    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.dialer-ext.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.dialer-ext.xml \
-    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.contacts.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.contacts.xml \
-    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.contacts-ext.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.contacts-ext.xml \
-    $(LOCAL_PATH)/prebuilt/axion/configs/preinstalled-packages-platform-telephony-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-platform-telephony-product.xml
+    $(LOCAL_PATH)/prebuilt/axion/configs/com.android.dialer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/axion_com.android.dialer.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/com.android.contacts.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/axion_com.android.contacts.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.dialer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/axion_privapp_whitelist_com.android.dialer.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.dialer-ext.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/axion_privapp_whitelist_com.android.dialer-ext.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.contacts.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/axion_privapp_whitelist_com.android.contacts.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.contacts-ext.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/axion_privapp_whitelist_com.android.contacts-ext.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/preinstalled-packages-platform-telephony-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/axion_preinstalled-packages-platform-telephony-product.xml
 
 # Infinity başlatıcı: son uygulamalar ve hareketler
 PRODUCT_PACKAGES += \
