@@ -1,0 +1,5 @@
+// Infinity Launcher3 provides recents and gestures instead of Pixel Launcher
+runtime_resource_overlay {
+    name: "InfinityRecentsOverlay",
+    system_ext_specific: true,
+}

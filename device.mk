@@ -8,14 +8,38 @@
 TARGET_HAS_UDFPS := true
 $(call inherit-product, device/xiaomi/sm8450-common/common.mk)
 
+# HyperOS Leica Camera (zeus-vendor.mk'dan ÖNCE: 60x camx ayarı öncelikli olsun)
+$(call inherit-product, vendor/xiaomi/leicacamera-zeus/leicacamera.mk)
+
 # Inherit from the proprietary version
 $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
-# MIUI Camera
-$(call inherit-product, device/xiaomi/miuicamera-zeus/device.mk)
 
 # Dolby Atmos
 $(call inherit-product, hardware/dolby/dolby.mk)
 
+
+# Google Telefon, Google Rehber ve Pixel Başlatıcı yerine Axion + Infinity
+TARGET_EXCLUDE_GOOGLE_DIALER := true
+TARGET_EXCLUDE_GOOGLE_CONTACTS := true
+TARGET_EXCLUDE_PIXEL_LAUNCHER := true
+
+# AxionOS Telefon ve Rehber
+PRODUCT_PACKAGES += \
+    AxionDialer \
+    AxionContacts
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/prebuilt/axion/configs/com.android.dialer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.dialer.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/com.android.contacts.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/com.android.contacts.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.dialer.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.dialer.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.dialer-ext.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.dialer-ext.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.contacts.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.contacts.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/privapp_whitelist_com.android.contacts-ext.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/permissions/privapp_whitelist_com.android.contacts-ext.xml \
+    $(LOCAL_PATH)/prebuilt/axion/configs/preinstalled-packages-platform-telephony-product.xml:$(TARGET_COPY_OUT_PRODUCT)/etc/sysconfig/preinstalled-packages-platform-telephony-product.xml
+
+# Infinity başlatıcı: son uygulamalar ve hareketler
+PRODUCT_PACKAGES += \
+    Launcher3QuickStep \
+    InfinityRecentsOverlay
 
 # Audio
 PRODUCT_COPY_FILES += \
