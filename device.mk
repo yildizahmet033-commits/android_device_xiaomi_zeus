@@ -41,6 +41,10 @@ PRODUCT_PACKAGES += \
     Launcher3QuickStep \
     InfinityRecentsOverlay
 
+# Ekran doygunluğu (SurfaceFlinger, en yüksek 2.0)
+PRODUCT_SYSTEM_PROPERTIES += \
+    persist.sys.sf.color_saturation=2.0
+
 # Audio
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/audio/mixer_paths_waipio_mtp.xml:$(TARGET_COPY_OUT_VENDOR)/etc/audio/sku_taro/mixer_paths_waipio_mtp.xml \
