@@ -18,6 +18,10 @@ $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
 $(call inherit-product, hardware/dolby/dolby.mk)
 
 
+# ZEUS_SADE=true  -> PIXEL: Pixel Başlatıcı + Google Telefon/Kişiler
+# tanımsız/başka -> INFINITY: Infinity başlatıcı + Axion Telefon/Rehber
+# Leica kamera, Dolby ve Ayarlar ekleri iki seçenekte de vardır.
+ifneq ($(ZEUS_SADE),true)
 # Google Telefon, Google Rehber ve Pixel Başlatıcı yerine Axion + Infinity
 TARGET_EXCLUDE_GOOGLE_DIALER := true
 TARGET_EXCLUDE_GOOGLE_CONTACTS := true
@@ -40,10 +44,7 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     Launcher3QuickStep \
     InfinityRecentsOverlay
-
-# Ekran doygunluğu (SurfaceFlinger, en yüksek 2.0)
-PRODUCT_SYSTEM_PROPERTIES += \
-    persist.sys.sf.color_saturation=2.0
+endif
 
 # Audio
 PRODUCT_COPY_FILES += \
