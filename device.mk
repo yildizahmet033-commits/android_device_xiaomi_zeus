@@ -17,11 +17,16 @@ $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
 # Dolby Atmos
 $(call inherit-product, hardware/dolby/dolby.mk)
 
+# Ekran doygunluğu ve çözünürlük ayarları
+PRODUCT_PACKAGES += \
+    ZeusParts
 
-# ZEUS_SADE=true  -> PIXEL: Pixel Başlatıcı + Google Telefon/Kişiler
-# tanımsız/başka -> INFINITY: Infinity başlatıcı + Axion Telefon/Rehber
-# Leica kamera, Dolby ve Ayarlar ekleri iki seçenekte de vardır.
-ifneq ($(ZEUS_SADE),true)
+
+# Varsayılan: orijinal Evolution X (Pixel Başlatıcı + Google Telefon/Kişiler)
+# ZEUS_INFINITY=true -> Infinity başlatıcı + Axion Telefon/Rehber
+# (Google uygulamalarını çıkarmak için vendor/gms'te TARGET_EXCLUDE_* desteği gerekir)
+# Leica kamera, Dolby ve ZeusParts iki seçenekte de vardır.
+ifeq ($(ZEUS_INFINITY),true)
 # Google Telefon, Google Rehber ve Pixel Başlatıcı yerine Axion + Infinity
 TARGET_EXCLUDE_GOOGLE_DIALER := true
 TARGET_EXCLUDE_GOOGLE_CONTACTS := true
