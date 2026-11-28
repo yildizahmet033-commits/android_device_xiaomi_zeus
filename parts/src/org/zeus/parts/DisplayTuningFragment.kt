@@ -38,12 +38,16 @@ class DisplayTuningFragment :
     override fun onResume() {
         super.onResume()
         saturation.value = ScreenSaturation.get(requireContext())
+        updateSaturationSummary(saturation.value)
         updateResolution()
     }
 
     override fun onPreferenceChange(preference: Preference, newValue: Any?): Boolean {
         when (preference) {
-            saturation -> ScreenSaturation.set(requireContext(), newValue as Int)
+            saturation -> {
+                ScreenSaturation.set(requireContext(), newValue as Int)
+                updateSaturationSummary(newValue)
+            }
             resolution -> {
                 val width = (newValue as String).toInt()
                 Thread { DisplayResolution.apply(width) }.start()
@@ -52,6 +56,10 @@ class DisplayTuningFragment :
             }
         }
         return true
+    }
+
+    private fun updateSaturationSummary(value: Int) {
+        saturation.summary = getString(R.string.screen_saturation_summary_value, value)
     }
 
     private fun updateResolution() {
