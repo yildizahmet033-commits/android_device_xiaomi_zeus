@@ -14,8 +14,7 @@ $(call inherit-product, vendor/xiaomi/leicacamera-zeus/leicacamera.mk)
 # Inherit from the proprietary version
 $(call inherit-product, vendor/xiaomi/zeus/zeus-vendor.mk)
 
-# Dolby Atmos
-$(call inherit-product, hardware/dolby/dolby.mk)
+# Dolby Atmos: sm8450-common (EvoX cnb-6.6) hardware/dolby/dolby.mk dosyasını zaten ekliyor
 
 # Ekran doygunluğu ve çözünürlük ayarları
 PRODUCT_PACKAGES += \
