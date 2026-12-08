@@ -4,8 +4,8 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <string name="display_tuning_title">Doygunluk ve çözünürlük</string>
-    <string name="display_tuning_summary">Ekran doygunluğu, görüntü çözünürlüğü</string>
+    <string name="display_tuning_title">Görüntü çözünürlüğü</string>
+    <string name="display_tuning_summary">Görüntü çözünürlüğü</string>
     <string name="screen_saturation_title">Ekran doygunluğu</string>
     <string name="screen_saturation_summary">%100 orijinal renktir</string>
     <string name="screen_saturation_summary_value">%%%1$d (%%100 orijinal renktir)</string>

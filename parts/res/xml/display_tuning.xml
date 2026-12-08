@@ -8,16 +8,6 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     android:title="@string/display_tuning_title">
 
-    <com.android.settingslib.widget.SliderPreference
-        android:key="screen_saturation"
-        android:title="@string/screen_saturation_title"
-        android:summary="@string/screen_saturation_summary"
-        android:persistent="false"
-        android:max="200"
-        app:min="100"
-        app:seekBarIncrement="5"
-        app:showSeekBarValue="true"
-        app:updatesContinuously="true" />
 
     <ListPreference
         android:key="display_resolution"
