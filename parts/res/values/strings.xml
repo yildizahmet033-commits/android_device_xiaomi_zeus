@@ -5,8 +5,8 @@
 -->
 <resources>
     <string name="app_name">Zeus Parts</string>
-    <string name="display_tuning_title">Display resolution</string>
-    <string name="display_tuning_summary">Display resolution</string>
+    <string name="display_tuning_title">Saturation and resolution</string>
+    <string name="display_tuning_summary">Screen saturation, display resolution</string>
     <string name="screen_saturation_title">Screen saturation</string>
     <string name="screen_saturation_summary">100% is the original color</string>
     <string name="screen_saturation_summary_value">%1$d%% (100%% is the original color)</string>
